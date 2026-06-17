@@ -1,0 +1,3 @@
+BookID,BookName,Author,Category,AvailableCopies,TotalCopies
+!06,ABC,SK,Book,5,5
+107,XYZ,BK,Food,3,3
